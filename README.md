@@ -4,7 +4,7 @@
 
 - Author: Amanda Cruz
 - Course: ITS 46600 - Data Visualization
-- Development Path: Path A - With an LLM
+- Development Path: Path B - Without an LLM
 
 ## Project Overview
 
